@@ -1,0 +1,883 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #222;
+}
+
+/* 🌐 الهيدر */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #00867d;
+}
+
+nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #00867d;
+}
+
+.invest-btn {
+    background: #00867d;
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.invest-btn:hover {
+    background: #015f56;
+}
+
+/* 🏠 قسم العرض */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 80px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #003c38;
+}
+
+.hero-text p {
+    margin: 15px 0;
+    font-size: 20px;
+}
+
+.cta {
+    background: #ff9500;
+    padding: 12px 22px;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cta:hover {
+    background: #c77400;
+}
+
+.hero img {
+    width: 400px;
+}
+
+/* 🌟 مميزات */
+.features {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.f-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature {
+    width: 250px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.feature h3 {
+    color: #00867d;
+    margin-bottom: 10px;
+}
+
+/* 📌 فوتر */
+footer {
+    background: #003c38;
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+    margin-top: 60px;
+}
+/* 📌 صفحة المشاريع */
+
+.projects-header {
+    text-align: center;
+    padding: 50px 10px;
+}
+
+.projects-header h1 {
+    color: #003c38;
+    font-size: 32px;
+}
+
+.projects-header p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px;
+}
+
+.project-card {
+    width: 260px;
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.10);
+    text-align: center;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    font-size: 19px;
+    color: #00867d;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.project-card span {
+    color: #ff9500;
+    font-weight: bold;
+}
+
+.progress-bar {
+    background: #eee;
+    border-radius: 10px;
+    height: 8px;
+    margin-top: 8px;
+}
+
+.progress {
+    background: #00b39d;
+    height: 8px;
+    border-radius: 10px;
+}
+
+.small {
+    font-size: 13px;
+    color: #666;
+}
+
+.small-btn {
+    margin-top: 10px;
+    padding: 6px 14px;
+    font-size: 14px;
+}
+/* 🧾 auth page */
+
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 10px;
+}
+
+.auth-box {
+    width: 360px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.10);
+    text-align: center;
+    animation: fadeIn .5s;
+}
+
+.auth-box h2 {
+    margin-bottom: 18px;
+    color: #003c38;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #00867d;
+    border: none;
+    color: #fff;
+    font-size: 17px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    background: #015f56;
+}
+
+.switch {
+    color: #ff9500;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* 🏗️ صفحة رفع مشروع */
+
+.upload-container {
+    text-align: center;
+    padding: 40px 10px;
+}
+
+.upload-container h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #003c38;
+}
+
+.upload-box {
+    width: 420px;
+    margin: auto;
+    background: #fff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+    text-align: right;
+}
+
+.upload-box label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #003c38;
+}
+
+.upload-box input, .upload-box textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.upload-box textarea {
+    height: 80px;
+    resize: none;
+}
+
+.upload-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 17px;
+    background: #00867d;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.upload-btn:hover {
+    background: #015f56;
+}
+/* 🎯 صفحة تفاصيل مشروع */
+
+.project-details {
+    padding: 30px 10px;
+}
+
+.project-header {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.project-header img {
+    width: 360px;
+    height: 240px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.project-header .info {
+    max-width: 420px;
+}
+
+.project-header .info h2 {
+    color: #00433f;
+    margin-bottom: 10px;
+}
+
+.project-header .info p {
+    font-size: 16px;
+    color: #333;
+}
+
+.project-header .stats p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.invest-btn {
+    display: block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    font-size: 18px;
+    background-color: #00a398;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.invest-btn:hover {
+    background-color: #01736a;
+}
+
+.fund-box {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.progress {
+    width: 70%;
+    margin: 15px auto;
+    background: #ddd;
+    height: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #009688, #00695c);
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+.fund-table {
+    margin: 20px auto;
+    width: 60%;
+    border-collapse: collapse;
+}
+
+.fund-table th, .fund-table td {
+    padding: 10px;
+    border: 1px solid #aaa;
+}
+/* 💳 صفحة الدفع */
+
+.payment-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px 10px;
+}
+
+.payment-box {
+  width: 400px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.payment-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00695c;
+}
+
+.payment-box label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+}
+
+.payment-box input, .payment-box select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.payment-box p {
+  font-size: 15px;
+  margin: 5px 0;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  font-size: 18px;
+  border: none;
+  background: #009688;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pay-btn:hover {
+  background: #00695c;
+}
+/* 🧾 لوحة تحكم المستثمر */
+
+.dashboard {
+  display: flex;
+  padding: 20px;
+}
+
+.side-menu {
+  width: 200px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  height: fit-content;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.side-menu h3 {
+  margin-bottom: 10px;
+  color: #00433f;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-menu li {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.side-menu li:hover, .side-menu .active {
+  background: #009688;
+  color: #fff;
+}
+
+.dash-content {
+  flex-grow: 1;
+  margin-right: 20px;
+}
+
+.dash-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.dash-table th, .dash-table td {
+  border: 1px solid #aaa;
+  padding: 10px;
+  text-align: center;
+}
+
+.mini-progress {
+  width: 60px;
+  height: 8px;
+  background: #ddd;
+  border-radius: 5px;
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.mini-progress div {
+  height: 100%;
+  background: #009688;
+  border-radius: 5px;
+}
+
+.wallet-box {
+  margin-top: 25px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 12px;
+  width: 330px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.wallet-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  margin-right: 8px;
+  cursor: pointer;
+  background-color: #00695c;
+  color: white;
+}
+
+.wallet-btn:hover {
+  background-color: #017f71;
+}
+/* 🏢 لوحة إدارة المشاريع (Admin) */
+
+.btn-edit, .btn-delete {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-edit {
+  background: #0277bd;
+  color: white;
+}
+
+.btn-edit:hover {
+  background: #015a8a;
+}
+
+.btn-delete {
+  background: #c62828;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #8e0000;
+}
+
+.add-btn {
+  padding: 12px 20px;
+  background: #009688;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.add-btn:hover {
+  background: #00695c;
+}
+/* 💳 محفظة المستثمر */
+
+.wallet-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 30px 10px;
+  flex-wrap: wrap;
+}
+
+.wallet-summary, .wallet-history {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.wallet-summary {
+  width: 300px;
+  text-align: center;
+}
+
+.wallet-history {
+  width: 450px;
+}
+
+.wallet-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #00695c;
+  color: #fff;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.wallet-btn:hover { background: #009688; }
+/* 🔐 صفحة دخول المشغل */
+
+.login-box {
+  width: 350px;
+  margin: 90px auto;
+  padding: 25px;
+  text-align: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+  color: #00433f;
+}
+
+.login-box input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+#loginAdminBtn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  font-size: 18px;
+  background: #00695c;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#loginAdminBtn:hover {
+  background: #009688;
+}
+
+.login-box .note {
+  font-size: 12px;
+  color: #c62828;
+  margin-top: 8px;
+}
+/* style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 140px);
+    padding: 2rem;
+}
+
+.auth-box {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(20px);
+    padding: 3rem;
+    border-radius: 25px;
+    box-shadow: 
+        0 25px 50px rgba(0, 0, 0, 0.15),
+        0 0 0 1px rgba(255, 255, 255, 0.1);
+    width: 100%;
+    max-width: 420px;
+    transition: all 0.4s ease;
+}
+
+.auth-box.hidden {
+    display: none;
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-size: 2.2rem;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 2px solid #e1e8ed;
+    border-radius: 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+}
+
+.auth-box input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 1.2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+}
+
+.auth-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+}
+
+.auth-btn:active {
+    transform: translateY(-1px);
+}
+
+.auth-box p {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #6b7280;
+}
+
+.switch {
+    color: #667eea;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.switch:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: rgba(255, 255, 255, 0.9);
+    background: rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    
+    nav {
+        gap: 1rem;
+    }
+    
+    .auth-box {
+        margin: 1rem;
+        padding: 2rem;
+    }
+    
+    .auth-box h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-box {
+        padding: 1.5rem;
+    }
+    
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Additional smooth transitions */
+.auth-box {
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

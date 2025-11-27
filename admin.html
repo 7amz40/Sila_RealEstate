@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة إدارة صِلة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">صلة - نظام الإدارة</div>
+  <nav>
+    <a href="#">إعدادات</a>
+  </nav>
+</header>
+
+<section class="dashboard">
+
+  <div class="side-menu">
+    <h3>⚙️ لوحة التحكم</h3>
+    <ul>
+      <li class="active">📁 إدارة المشاريع</li>
+      <li>👷 طلبات المطورين</li>
+      <li>💰 سجل التمويل</li>
+      <li>👤 المستثمرين</li>
+      <li>🚪 تسجيل خروج</li>
+    </ul>
+  </div>
+
+  <div class="dash-content">
+
+    <h2>📁 المشاريع الحالية</h2>
+    <table class="dash-table">
+      <tr>
+        <th>اسم المشروع</th>
+        <th>التكلفة</th>
+        <th>التمويل الحالي</th>
+        <th>إجراءات</th>
+      </tr>
+
+      <tr>
+        <td>مجمع سكني – الخوض 7</td>
+        <td>180,000 ريال</td>
+        <td>62%</td>
+        <td>
+          <button class="btn-edit">✏️ تعديل</button>
+          <button class="btn-delete">🗑 حذف</button>
+        </td>
+      </tr>
+
+      <tr>
+        <td>مبنى تجاري – حيل العوامر</td>
+        <td>230,000 ريال</td>
+        <td>44%</td>
+        <td>
+          <button class="btn-edit">✏️ تعديل</button>
+          <button class="btn-delete">🗑 حذف</button>
+        </td>
+      </tr>
+
+    </table>
+
+    <br>
+    <button class="add-btn">➕ إضافة مشروع جديد</button>
+
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2025 منصة صِلة للتمويل العقاري — لوحة المشغل</p>
+</footer>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
